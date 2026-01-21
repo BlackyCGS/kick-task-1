@@ -13,7 +13,7 @@ import org.slf4j.LoggerFactory;
 
 public class CustomFileReaderImpl implements CustomFileReader {
     private final Logger logger = LoggerFactory.getLogger(CustomFileReaderImpl.class);
-    private static final String FILENAME = "public/input.txt";
+    private static final String FILENAME = "data/input.txt";
 
     @Override
     public List<String> readFile() {

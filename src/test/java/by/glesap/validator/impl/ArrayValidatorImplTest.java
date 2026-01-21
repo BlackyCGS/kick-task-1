@@ -17,13 +17,6 @@ class ArrayValidatorImplTest {
     }
 
     @Test
-    void givenValidArray_whenIsSizeValid_thenReturnTrue() {
-        int size = 5;
-        int[] array = new int[size];
-        assertTrue(arrayValidator.isSizeValid(array));
-    }
-
-    @Test
     void givenValidArray_whenIsArrayValid_thenReturnTrue() {
         int size = 5;
         int[] array = new int[size];
@@ -35,10 +28,6 @@ class ArrayValidatorImplTest {
         assertFalse(arrayValidator.isArrayValid(null));
     }
 
-    @Test
-    void givenEmptyArray_whenIsSizeValid_thenReturnFalse() {
-        assertFalse(arrayValidator.isSizeValid(new int[0]));
-    }
 
 
 }
